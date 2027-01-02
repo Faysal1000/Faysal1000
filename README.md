@@ -3,7 +3,7 @@
                             Faysal Ahmmed
                             ──────────────────────────────────────────────────────────────────────────
                             OS:                    Human
-                            Uptime:                25 years, 8 months, 7 days
+                            Uptime:                25 years, 8 months, 8 days
                             Host:                  Dhaka, Bangladesh
                             Kernel:                Computer Scientist (AI • Robotics • ML)
                             
@@ -31,8 +31,8 @@ ________/_]_[_\___________
                             
                             Stats ────────────────────────────────────────────────────────────────────
                             Repos:                 22 (18 public, 4 private)
-                            Commits.All:           767
-                            LOC:                   10.6M (+9,912,305, -670,086)
+                            Commits.All:           768
+                            LOC:                   10.6M (+9,917,235, -674,421)
                             Research Years:        2+
                             Publications:          11
                             Research Areas:        AI • Robotics • Vision
